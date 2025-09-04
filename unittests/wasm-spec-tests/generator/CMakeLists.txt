@@ -1,7 +1,7 @@
 # ##################################################################################################
 # Defines the sysio-wasm-spec-tests generator and generated tests
 # ##################################################################################################
-cmake_minimum_required(VERSION 3.8)
+cmake_minimum_required( VERSION 3.20 )
 set(VERSION_MAJOR 0)
 set(VERSION_MINOR 0)
 set(VERSION_PATCH 1)

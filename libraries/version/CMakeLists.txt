@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required( VERSION 3.20 )
 project(Version)
 
 # Define the version metadata by default, in case `git` cannot be found.
