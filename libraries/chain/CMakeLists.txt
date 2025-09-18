@@ -41,7 +41,7 @@ if("sys-vm-oc" IN_LIST SYSIO_WASM_RUNTIMES)
    list(APPEND CHAIN_SYSVMOC_SOURCES webassembly/runtimes/sys-vm-oc/llvmWARshim.cpp)
    set_source_files_properties(webassembly/runtimes/sys-vm-oc/llvmWARshim.cpp PROPERTIES COMPILE_FLAGS "--std=gnu++17")
 
-   llvm_map_components_to_libnames(LLVM_LIBS support core passes mcjit native orcjit)
+   llvm_map_components_to_libnames(LLVM_LIBS support core passes native orcjit)
    include_directories(SYSTEM ${LLVM_INCLUDE_DIRS})
    add_definitions(${LLVM_DEFINITIONS})
 
